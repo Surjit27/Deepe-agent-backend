@@ -117,6 +117,7 @@ OpenAPI: http://localhost:4100/docs
 | **Runbooks** | Each repo’s `README.md` |
 | **Local dev issues** | [TROUBLESHOOTING.md](./TROUBLESHOOTING.md) |
 | **Schema architecture** | [SCHEMA_ARCHITECTURE.md](./SCHEMA_ARCHITECTURE.md) |
+| **Job lifecycle** | [JOB_LIFECYCLE.md](./JOB_LIFECYCLE.md) |
 
 When system scope changes, update the matching sections in **all three** `PROJECT_AND_SCOPE.md` copies and bump the *Last updated* line below.
 
@@ -134,4 +135,4 @@ This does **not** modify global Git configuration.
 
 ---
 
-*Last updated: 2026-11-28 — keep in sync with sibling copies in `Frontend/docs/` and `backend/docs/` when system scope changes.*
+*Last updated: 2026-11-29 — keep in sync with sibling copies in `Frontend/docs/` and `backend/docs/` when system scope changes.*
