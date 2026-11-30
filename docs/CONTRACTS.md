@@ -8,4 +8,6 @@ When Node adds fields:
 2. Bump contract comments in Node services that call `/v1/jobs/*`.
 3. Refresh Frontend types only after Node exposes stable portal APIs (not raw internal shapes).
 
+Contract doc changes follow the same `main` integration flow as code (`gh pr merge` optional).
+
 *Last updated: 2026-11-30*
