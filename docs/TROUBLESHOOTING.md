@@ -40,6 +40,12 @@ alembic upgrade head
 
 If `upgrade` fails mid-way, inspect `alembic_version` in schema **`ai`**—never drop `public` tables from the Node side.
 
+## Mongo connection refused
+
+1. `docker compose ps` from `backend/` — Mongo must be **healthy**.
+2. Match `MONGO_URI` host (`mongo` in Compose vs `localhost` from host-run uvicorn).
+3. Index jobs can still update Postgres while snapshot writes fail—check worker logs for `pymongo` errors.
+
 ## OpenAPI drift with Node
 
 Regenerate or hand-sync types from http://localhost:4100/openapi.json when `app/contracts/` changes. See [SCHEMA_ARCHITECTURE.md](./SCHEMA_ARCHITECTURE.md) for identity fields.
@@ -49,4 +55,4 @@ Regenerate or hand-sync types from http://localhost:4100/openapi.json when `app/
 - [PROJECT_AND_SCOPE.md](./PROJECT_AND_SCOPE.md)
 - [../README.md](../README.md)
 
-*Last updated: 2026-11-29*
+*Last updated: 2026-11-30*
