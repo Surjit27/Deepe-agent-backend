@@ -1,0 +1,11 @@
+# Internal API contracts
+
+Source of truth for worker payloads: `app/contracts/` and live OpenAPI at http://localhost:4100/openapi.json.
+
+When Node adds fields:
+
+1. Update Pydantic models and route handlers.
+2. Bump contract comments in Node services that call `/v1/jobs/*`.
+3. Refresh Frontend types only after Node exposes stable portal APIs (not raw internal shapes).
+
+*Last updated: 2026-11-30*
