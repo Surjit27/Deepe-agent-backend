@@ -2,6 +2,8 @@
 
 Source of truth for worker payloads: `app/contracts/` and live OpenAPI at http://localhost:4100/openapi.json.
 
+Prefer **additive** JSON fields on existing job bodies—breaking renames require Node + worker deploy in the same window.
+
 When Node adds fields:
 
 1. Update Pydantic models and route handlers.
@@ -10,4 +12,4 @@ When Node adds fields:
 
 Contract doc changes follow the same `main` integration flow as code (`gh pr merge` optional).
 
-*Last updated: 2026-11-30*
+*Last updated: 2026-12-01*
