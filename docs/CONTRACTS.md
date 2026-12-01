@@ -12,4 +12,6 @@ When Node adds fields:
 
 Contract doc changes follow the same `main` integration flow as code (`gh pr merge` optional).
 
+After merge, pull **Python-backend** and restart uvicorn if OpenAPI changed.
+
 *Last updated: 2026-12-01*
