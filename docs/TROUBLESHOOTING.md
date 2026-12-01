@@ -46,6 +46,10 @@ If `upgrade` fails mid-way, inspect `alembic_version` in schema **`ai`**—never
 2. Match `MONGO_URI` host (`mongo` in Compose vs `localhost` from host-run uvicorn).
 3. Index jobs can still update Postgres while snapshot writes fail—check worker logs for `pymongo` errors.
 
+## Uvicorn reload misses env changes
+
+`.env` is read at process start—restart uvicorn after changing `INTERNAL_API_KEY` or `DATABASE_URL`. `--reload` only watches Python files, not dotenv.
+
 ## OpenAPI drift with Node
 
 Regenerate or hand-sync types from http://localhost:4100/openapi.json when `app/contracts/` changes. See [SCHEMA_ARCHITECTURE.md](./SCHEMA_ARCHITECTURE.md) for identity fields.
@@ -55,4 +59,4 @@ Regenerate or hand-sync types from http://localhost:4100/openapi.json when `app/
 - [PROJECT_AND_SCOPE.md](./PROJECT_AND_SCOPE.md)
 - [../README.md](../README.md)
 
-*Last updated: 2026-11-30*
+*Last updated: 2026-12-01*
