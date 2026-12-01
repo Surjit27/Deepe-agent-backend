@@ -136,4 +136,4 @@ This does **not** modify global Git configuration.
 
 ---
 
-*Last updated: 2026-11-30 — keep in sync with sibling copies in `Frontend/docs/` and `backend/docs/` when system scope changes.*
+*Last updated: 2026-12-01 — keep in sync with sibling copies in `Frontend/docs/` and `backend/docs/` when system scope changes.*
