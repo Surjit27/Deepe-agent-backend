@@ -6,6 +6,8 @@
 
 **Decode** jobs follow the same handoff pattern but skip long-running git clones—Node supplies prompt context inline.
 
+**Cancel:** Node should mark portal rows failed if the worker times out; stale `ai.index_jobs` with `running` after API restart may need manual status correction in dev.
+
 Failed jobs stay in `ai.index_jobs` with error text—cross-check the matching `public.index_run` row. See [SCHEMA_ARCHITECTURE.md](./SCHEMA_ARCHITECTURE.md).
 
-*Last updated: 2026-11-30*
+*Last updated: 2026-12-01*
