@@ -63,4 +63,8 @@ Regenerate or hand-sync types from http://localhost:4100/openapi.json when `app/
 
 Set `LOG_LEVEL=debug` when tracing a job id shared with Node. Default `info` is enough for daily dev.
 
-*Last updated: 2026-12-02*
+## Health check passes but DB down
+
+`/health` may be shallow—verify `DATABASE_URL` with `alembic current` when jobs fail instantly.
+
+*Last updated: 2026-12-03*
