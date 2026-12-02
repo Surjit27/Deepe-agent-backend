@@ -59,4 +59,8 @@ Regenerate or hand-sync types from http://localhost:4100/openapi.json when `app/
 - [PROJECT_AND_SCOPE.md](./PROJECT_AND_SCOPE.md)
 - [../README.md](../README.md)
 
-*Last updated: 2026-12-01*
+## Structured logs
+
+Set `LOG_LEVEL=debug` when tracing a job id shared with Node. Default `info` is enough for daily dev.
+
+*Last updated: 2026-12-02*
