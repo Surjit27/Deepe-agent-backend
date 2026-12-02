@@ -8,4 +8,6 @@ Uses **structlog**-style JSON in production paths; stderr in local uvicorn.
 | Less noise | `LOG_LEVEL=warning` |
 | Startup failures | Read uvicorn traceback before tailing job logs |
 
-*Last updated: 2026-12-02*
+Avoid logging raw API keys even at debug level—Node should strip before calling worker.
+
+*Last updated: 2026-12-03*
