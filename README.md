@@ -7,6 +7,7 @@ FastAPI **internal** worker for **git indexing**, **static graph extraction**, a
 **Schema split:** [docs/SCHEMA_ARCHITECTURE.md](docs/SCHEMA_ARCHITECTURE.md)  
 **Job lifecycle:** [docs/JOB_LIFECYCLE.md](docs/JOB_LIFECYCLE.md)  
 **Contracts:** [docs/CONTRACTS.md](docs/CONTRACTS.md)  
+**Logging:** [docs/LOGGING.md](docs/LOGGING.md)  
 **GitHub integration branch:** `main`.
 
 ## Layout
