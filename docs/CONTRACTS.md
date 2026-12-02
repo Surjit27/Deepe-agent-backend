@@ -14,4 +14,6 @@ Contract doc changes follow the same `main` integration flow as code (`gh pr mer
 
 After merge, pull **Python-backend** and restart uvicorn if OpenAPI changed.
 
-*Last updated: 2026-12-01*
+Diff OpenAPI after contract edits: `curl -s localhost:4100/openapi.json | jq '.paths | keys'`.
+
+*Last updated: 2026-12-02*
