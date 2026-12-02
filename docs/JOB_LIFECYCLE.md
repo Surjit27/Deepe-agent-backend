@@ -10,4 +10,6 @@
 
 Failed jobs stay in `ai.index_jobs` with error text—cross-check the matching `public.index_run` row. See [SCHEMA_ARCHITECTURE.md](./SCHEMA_ARCHITECTURE.md).
 
-*Last updated: 2026-12-01*
+Log the worker `job_id` when parallel devs share one Postgres instance.
+
+*Last updated: 2026-12-02*
