@@ -7,4 +7,6 @@
 
 Node should probe **4100** before enqueueing index jobs in strict setups.
 
-*Last updated: 2026-12-03*
+From Node Docker, use host `host.docker.internal` or service name if worker is containerized later.
+
+*Last updated: 2026-12-04*
