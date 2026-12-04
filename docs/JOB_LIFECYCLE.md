@@ -12,4 +12,6 @@ Failed jobs stay in `ai.index_jobs` with error text—cross-check the matching `
 
 Log the worker `job_id` when parallel devs share one Postgres instance.
 
-*Last updated: 2026-12-02*
+See [DECODE.md](./DECODE.md) for non-index job paths.
+
+*Last updated: 2026-12-04*
