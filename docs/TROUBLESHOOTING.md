@@ -67,4 +67,8 @@ Set `LOG_LEVEL=debug` when tracing a job id shared with Node. Default `info` is 
 
 `/health` may be shallow—verify `DATABASE_URL` with `alembic current` when jobs fail instantly.
 
-*Last updated: 2026-12-03*
+## Decode timeout while index works
+
+Decode uses different timeouts and payload limits—check Node proxy timeout and provider rate limits separately.
+
+*Last updated: 2026-12-04*
