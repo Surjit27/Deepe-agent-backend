@@ -16,4 +16,6 @@ After merge, pull **Python-backend** and restart uvicorn if OpenAPI changed.
 
 Diff OpenAPI after contract edits: `curl -s localhost:4100/openapi.json | jq '.paths | keys'`.
 
-*Last updated: 2026-12-02*
+Version breaking changes in commit messages so Node and worker deploy together.
+
+*Last updated: 2026-12-05*
