@@ -4,4 +4,6 @@ Short-lived LLM calls triggered by Node with inline context (no full repo clone)
 
 On failure, return structured error JSON so Node can surface a portal-safe message.
 
-*Last updated: 2026-12-04*
+Index and decode share internal auth—never expose `/v1/jobs/*` to the browser.
+
+*Last updated: 2026-12-05*

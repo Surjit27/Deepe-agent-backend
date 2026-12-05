@@ -1,0 +1,9 @@
+# Indexing pipeline (worker)
+
+1. Clone or fetch Git source per job parameters.
+2. Parse tree into graph structures; persist snippets to Mongo.
+3. Report status to `ai.index_jobs`; Node mirrors summary in `public`.
+
+Large repos: watch disk under temp clone directories during local dev.
+
+*Last updated: 2026-12-05*
