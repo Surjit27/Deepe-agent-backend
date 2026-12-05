@@ -10,6 +10,7 @@ FastAPI **internal** worker for **git indexing**, **static graph extraction**, a
 **Logging:** [docs/LOGGING.md](docs/LOGGING.md)  
 **Health:** [docs/HEALTH.md](docs/HEALTH.md)  
 **Decode:** [docs/DECODE.md](docs/DECODE.md)  
+**Indexing:** [docs/INDEXING.md](docs/INDEXING.md)  
 **GitHub integration branch:** `main`.
 
 ## Layout
