@@ -6,4 +6,6 @@
 
 Large repos: watch disk under temp clone directories during local dev.
 
-*Last updated: 2026-12-05*
+Cancel long index jobs from Node when users navigate away—worker may still finish unless you add abort signals.
+
+*Last updated: 2026-12-06*
