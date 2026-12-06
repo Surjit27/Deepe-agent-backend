@@ -10,4 +10,6 @@ Uses **structlog**-style JSON in production paths; stderr in local uvicorn.
 
 Avoid logging raw API keys even at debug level—Node should strip before calling worker.
 
-*Last updated: 2026-12-03*
+Prefer one log line per job state transition in production paths.
+
+*Last updated: 2026-12-06*
