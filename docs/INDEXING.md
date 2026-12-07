@@ -8,4 +8,6 @@ Large repos: watch disk under temp clone directories during local dev.
 
 Cancel long index jobs from Node when users navigate away—worker may still finish unless you add abort signals.
 
-*Last updated: 2026-12-06*
+Pin Python dependency versions when reproducing index output for support tickets.
+
+*Last updated: 2026-12-07*
