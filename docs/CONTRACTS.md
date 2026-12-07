@@ -18,4 +18,6 @@ Diff OpenAPI after contract edits: `curl -s localhost:4100/openapi.json | jq '.p
 
 Version breaking changes in commit messages so Node and worker deploy together.
 
-*Last updated: 2026-12-05*
+Archive OpenAPI snapshots in release notes when shipping worker changes.
+
+*Last updated: 2026-12-07*
