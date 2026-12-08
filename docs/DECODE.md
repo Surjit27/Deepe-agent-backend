@@ -6,4 +6,6 @@ On failure, return structured error JSON so Node can surface a portal-safe messa
 
 Index and decode share internal auth—never expose `/v1/jobs/*` to the browser.
 
-*Last updated: 2026-12-05*
+Decode latency should be tracked separately from index durations in dashboards.
+
+*Last updated: 2026-12-08*
