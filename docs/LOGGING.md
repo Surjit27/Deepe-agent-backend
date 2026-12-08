@@ -12,4 +12,6 @@ Avoid logging raw API keys even at debug level—Node should strip before callin
 
 Prefer one log line per job state transition in production paths.
 
-*Last updated: 2026-12-06*
+Redact repository URLs that embed tokens before logging clone commands.
+
+*Last updated: 2026-12-08*
