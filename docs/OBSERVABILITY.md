@@ -4,4 +4,6 @@ Correlate logs with Node using job id and request id fields when present. No sep
 
 For production, front with your platform collector; keep PII out of debug lines.
 
-*Last updated: 2026-12-06*
+Tag logs with tenant id when Node passes it in the job body for multi-tenant dev.
+
+*Last updated: 2026-12-08*
