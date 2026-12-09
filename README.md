@@ -13,6 +13,7 @@ FastAPI **internal** worker for **git indexing**, **static graph extraction**, a
 **Indexing:** [docs/INDEXING.md](docs/INDEXING.md)  
 **Health probes:** see [docs/HEALTH.md](docs/HEALTH.md) for CI checks  
 **Observability:** [docs/OBSERVABILITY.md](docs/OBSERVABILITY.md)  
+**Graph snapshots:** [docs/GRAPH_SNAPSHOTS.md](docs/GRAPH_SNAPSHOTS.md)  
 **GitHub integration branch:** `main`.
 
 ## Layout
