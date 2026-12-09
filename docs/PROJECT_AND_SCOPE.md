@@ -124,6 +124,7 @@ OpenAPI: http://localhost:4100/docs
 | **Decode** | [DECODE.md](./DECODE.md) |
 | **Indexing** | [INDEXING.md](./INDEXING.md) |
 | **Observability** | [OBSERVABILITY.md](./OBSERVABILITY.md) |
+| **Graph snapshots** | [GRAPH_SNAPSHOTS.md](./GRAPH_SNAPSHOTS.md) |
 
 When system scope changes, update the matching sections in **all three** `PROJECT_AND_SCOPE.md` copies and bump the *Last updated* line below.
 
@@ -141,4 +142,4 @@ This does **not** modify global Git configuration.
 
 ---
 
-*Last updated: 2026-12-08 — keep in sync with sibling copies in `Frontend/docs/` and `backend/docs/` when system scope changes.*
+*Last updated: 2026-12-09 — keep in sync with sibling copies in `Frontend/docs/` and `backend/docs/` when system scope changes.*
