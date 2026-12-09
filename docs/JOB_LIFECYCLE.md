@@ -14,4 +14,6 @@ Log the worker `job_id` when parallel devs share one Postgres instance.
 
 See [DECODE.md](./DECODE.md) for non-index job paths.
 
-*Last updated: 2026-12-04*
+Snapshot phase failures may leave jobs `completed` in `ai` while graphs are empty—see GRAPH_SNAPSHOTS.md.
+
+*Last updated: 2026-12-09*
