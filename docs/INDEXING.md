@@ -10,4 +10,6 @@ Cancel long index jobs from Node when users navigate away—worker may still fin
 
 Pin Python dependency versions when reproducing index output for support tickets.
 
-*Last updated: 2026-12-07*
+After index completes, confirm Mongo snapshot size is non-zero before marking portal run success.
+
+*Last updated: 2026-12-09*
