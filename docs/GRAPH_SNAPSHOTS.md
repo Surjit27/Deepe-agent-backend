@@ -4,4 +4,6 @@ Indexing writes snippet and graph payloads for Node to expose on portal APIs. Po
 
 If explorer is empty but jobs succeed, check Mongo connectivity and snapshot write errors in worker logs.
 
-*Last updated: 2026-12-09*
+Large snapshots may require tuning Mongo pool sizes on the worker.
+
+*Last updated: 2026-12-10*

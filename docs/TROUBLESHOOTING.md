@@ -71,4 +71,8 @@ Set `LOG_LEVEL=debug` when tracing a job id shared with Node. Default `info` is 
 
 Decode uses different timeouts and payload limits—check Node proxy timeout and provider rate limits separately.
 
-*Last updated: 2026-12-04*
+## Disk full during index
+
+Clear temp clone roots and Docker volumes; see [TEMP_CLONES.md](./TEMP_CLONES.md).
+
+*Last updated: 2026-12-10*
