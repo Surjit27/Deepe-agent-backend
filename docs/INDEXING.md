@@ -12,4 +12,6 @@ Pin Python dependency versions when reproducing index output for support tickets
 
 After index completes, confirm Mongo snapshot size is non-zero before marking portal run success.
 
-*Last updated: 2026-12-09*
+Import-map extraction runs with indexing when enabled—see REPO_IMPORTS.md.
+
+*Last updated: 2026-12-11*
