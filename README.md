@@ -16,6 +16,7 @@ FastAPI **internal** worker for **git indexing**, **static graph extraction**, a
 **Graph snapshots:** [docs/GRAPH_SNAPSHOTS.md](docs/GRAPH_SNAPSHOTS.md)  
 **Temp clones:** [docs/TEMP_CLONES.md](docs/TEMP_CLONES.md)  
 **Repo imports:** [docs/REPO_IMPORTS.md](docs/REPO_IMPORTS.md)  
+**Rate limits:** [docs/RATE_LIMITS.md](docs/RATE_LIMITS.md)  
 **GitHub integration branch:** `main`.
 
 ## Layout
