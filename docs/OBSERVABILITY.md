@@ -6,4 +6,6 @@ For production, front with your platform collector; keep PII out of debug lines.
 
 Tag logs with tenant id when Node passes it in the job body for multi-tenant dev.
 
-*Last updated: 2026-12-08*
+Tag decode logs with provider name for throttle diagnosis.
+
+*Last updated: 2026-12-12*
