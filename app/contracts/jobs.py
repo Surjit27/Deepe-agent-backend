@@ -1,6 +1,6 @@
 from typing import Literal
 
-from pydantic import BaseModel, Field
+from pydantic import BaseModel, Field, field_validator
 
 from app.contracts.graph import GraphSnapshot
 
@@ -27,7 +27,14 @@ class DecodeJobRequest(BaseModel):
     client_user_id: str
     backend_id: str
     provider: Literal["openai", "gemini"] = "openai"
-    model: str | None = None
+    model: str | None = Field(default=None, max_length=128)
+
+    @field_validator("model", mode="before")
+    @classmethod
+    def _strip_model(cls, value: object) -> object:
+        if value is None or value == "":
+            return None
+        return str(value).strip()
     openai_api_key: str | None = None
     google_api_key: str | None = None
 
