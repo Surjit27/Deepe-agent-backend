@@ -7,7 +7,9 @@ from app.contracts.jobs import DecodeJobRequest, DecodeJobResponse, IndexJobRequ
 from app.db.models import DecodeJob, IndexJob
 from app.db.session import get_db
 from app.services.indexer import run_static_index
-from app.services.llm_decode import run_decode_stub
+from app.lib.logging_extra import bind_job_context, clear_job_context
+from app.lib.rate_limit import is_retryable_http_status
+from app.services.llm_decode import provider_config_warning, run_decode_stub
 
 router = APIRouter(tags=["jobs"], dependencies=[Depends(require_internal_key)])
 log = structlog.get_logger()
@@ -28,6 +30,7 @@ def create_index_job(body: IndexJobRequest, db: Session = Depends(get_db)) -> In
     db.commit()
     db.refresh(row)
 
+    bind_job_context(job_id=str(row.id), index_run_id=body.index_run_id)
     log.info("index_job_started", index_run_id=body.index_run_id, backend_id=body.backend_id)
     snapshot = run_static_index(body)
     row.status = "succeeded"
@@ -35,6 +38,7 @@ def create_index_job(body: IndexJobRequest, db: Session = Depends(get_db)) -> In
     row.edge_count = len(snapshot.edges)
     db.commit()
 
+    clear_job_context()
     return IndexJobResponse(job_id=str(row.id), status=row.status, graph=snapshot)
 
 
@@ -51,7 +55,14 @@ def create_decode_job(body: DecodeJobRequest, db: Session = Depends(get_db)) -> 
     db.commit()
     db.refresh(row)
 
-    result = run_decode_stub(body)
+    bind_job_context(job_id=str(row.id), index_run_id=body.index_run_id, provider=body.provider)
+    warn = provider_config_warning(body)
+    if warn:
+        log.warning("decode_provider_config", message=warn, retryable=is_retryable_http_status(503))
+    try:
+        result = run_decode_stub(body)
+    finally:
+        clear_job_context()
     row.status = "succeeded"
     row.prompt_tokens = result.prompt_tokens
     row.completion_tokens = result.completion_tokens
