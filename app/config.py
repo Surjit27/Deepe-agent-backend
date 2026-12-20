@@ -9,6 +9,7 @@ class Settings(BaseSettings):
     env: str = "development"
     port: int = 4100
     log_level: str = "info"
+    decode_http_timeout_seconds: int = 120
     internal_api_key: str = "dev-internal-key-change-me"
 
     database_url: str = "postgresql+psycopg://aazhi:aazhi@127.0.0.1:5433/aazhi"
