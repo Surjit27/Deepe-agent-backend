@@ -12,12 +12,15 @@ class DecodeResult:
     completion_tokens: int
 
 
-def run_decode_stub(body: DecodeJobRequest) -> DecodeResult:
+def provider_config_warning(body: DecodeJobRequest) -> str | None:
     if body.provider == "openai" and not (body.openai_api_key or _env_openai()):
-        pass
+        return "OpenAI API key is not configured"
     if body.provider == "gemini" and not (body.google_api_key or _env_google()):
-        pass
+        return "Google API key is not configured"
+    return None
 
+
+def run_decode_stub(body: DecodeJobRequest) -> DecodeResult:
     return DecodeResult(
         summaries=[
             SymbolSummary(
