@@ -8,4 +8,6 @@ Tag logs with tenant id when Node passes it in the job body for multi-tenant dev
 
 Tag decode logs with provider name for throttle diagnosis.
 
-*Last updated: 2026-12-12*
+Use `bind_job_context` / `clear_job_context` from [WORKER_LIBS.md](./WORKER_LIBS.md) around job handlers.
+
+*Last updated: 2026-12-22*

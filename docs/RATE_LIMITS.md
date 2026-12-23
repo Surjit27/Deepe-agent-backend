@@ -4,4 +4,6 @@ LLM providers may throttle burst decode traffic. Node should backoff and surface
 
 Log provider HTTP status separately from worker exceptions.
 
-*Last updated: 2026-12-12*
+See `is_retryable_http_status` in [WORKER_LIBS.md](./WORKER_LIBS.md).
+
+*Last updated: 2026-12-22*

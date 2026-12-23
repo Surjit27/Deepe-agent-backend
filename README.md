@@ -17,6 +17,8 @@ FastAPI **internal** worker for **git indexing**, **static graph extraction**, a
 **Temp clones:** [docs/TEMP_CLONES.md](docs/TEMP_CLONES.md)  
 **Repo imports:** [docs/REPO_IMPORTS.md](docs/REPO_IMPORTS.md)  
 **Rate limits:** [docs/RATE_LIMITS.md](docs/RATE_LIMITS.md)  
+**Worker libs:** [docs/WORKER_LIBS.md](docs/WORKER_LIBS.md)  
+**End-of-year smoke:** [docs/END_OF_YEAR_SMOKE.md](docs/END_OF_YEAR_SMOKE.md)  
 **GitHub integration branch:** `main`.
 
 ## Layout
