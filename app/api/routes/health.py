@@ -12,5 +12,6 @@ def health() -> dict:
         "ok": True,
         "service": "aazhi-python-backend",
         "env": s.env,
+        "log_level": s.log_level,
         "postgres_schema": s.postgres_schema,
     }
