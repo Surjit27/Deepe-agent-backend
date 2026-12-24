@@ -19,6 +19,9 @@ FastAPI **internal** worker for **git indexing**, **static graph extraction**, a
 **Rate limits:** [docs/RATE_LIMITS.md](docs/RATE_LIMITS.md)  
 **Worker libs:** [docs/WORKER_LIBS.md](docs/WORKER_LIBS.md)  
 **End-of-year smoke:** [docs/END_OF_YEAR_SMOKE.md](docs/END_OF_YEAR_SMOKE.md)  
+**Holiday ops:** [docs/HOLIDAY_OPS.md](docs/HOLIDAY_OPS.md)  
+**Internal API:** [docs/INTERNAL_API.md](docs/INTERNAL_API.md)  
+**January smoke:** [docs/JAN_SMOKE.md](docs/JAN_SMOKE.md)  
 **GitHub integration branch:** `main`.
 
 ## Layout
