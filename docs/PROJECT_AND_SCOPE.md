@@ -130,6 +130,10 @@ OpenAPI: http://localhost:4100/docs
 | **Rate limits** | [RATE_LIMITS.md](./RATE_LIMITS.md) |
 | **Worker libs** | [WORKER_LIBS.md](./WORKER_LIBS.md) |
 | **End-of-year smoke** | [END_OF_YEAR_SMOKE.md](./END_OF_YEAR_SMOKE.md) |
+| **Holiday ops** | [HOLIDAY_OPS.md](./HOLIDAY_OPS.md) |
+| **Integration flow** | [INTEGRATION_FLOW.md](./INTEGRATION_FLOW.md) |
+| **Internal API** | [INTERNAL_API.md](./INTERNAL_API.md) |
+| **January smoke** | [JAN_SMOKE.md](./JAN_SMOKE.md) |
 
 When system scope changes, update the matching sections in **all three** `PROJECT_AND_SCOPE.md` copies and bump the *Last updated* line below.
 
@@ -147,4 +151,4 @@ This does **not** modify global Git configuration.
 
 ---
 
-*Last updated: 2026-12-23 — keep in sync with sibling copies in `Frontend/docs/` and `backend/docs/` when system scope changes.*
+*Last updated: 2026-12-28 — keep in sync with sibling copies in `Frontend/docs/` and `backend/docs/` when system scope changes.*
