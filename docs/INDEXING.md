@@ -14,4 +14,6 @@ After index completes, confirm Mongo snapshot size is non-zero before marking po
 
 Import-map extraction runs with indexing when enabled—see REPO_IMPORTS.md.
 
-*Last updated: 2026-12-11*
+Node triggers jobs after GitHub connect—see backend `GITHUB_INDEX_FLOW.md`.
+
+*Last updated: 2026-12-27*
