@@ -4,4 +4,4 @@
 2. Smoke `POST /jobs/index` with dev internal key (see [INTERNAL_API.md](./INTERNAL_API.md)).
 3. Review structlog output for `job_id` context on index jobs.
 
-*Last updated: 2026-12-28*
+*Last updated: 2027-01-02*
