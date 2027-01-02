@@ -18,3 +18,7 @@ Daily doc pass for days without commits. Cross-repo dates should stay aligned wi
 ## 2027-01-01
 
 - Skim [CONTRACTS.md](./CONTRACTS.md) when Node adds job fields; OpenAPI at `/docs` is the HTTP truth.
+
+## 2027-01-02
+
+- Complete [JAN_SMOKE.md](./JAN_SMOKE.md); tail structlog for `job_id` on a sample index POST.
